@@ -1,0 +1,68 @@
+:root {
+  /* Dark Premium Theme - Bazaar */
+  --bg-main: #0B090F; /* Deepest purple-black */
+  --bg-surface: #151120; /* Slightly elevated surface */
+  --bg-surface-light: #201A30; /* Lighter surface */
+  
+  --text-primary: #FFFFFF;
+  --text-secondary: #A9A2BA;
+  
+  --color-saffron: #FF9933; /* Vibrant saffron/orange */
+  --color-gold: #FFD700; /* Luxury gold */
+  --color-purple: #8E44AD; /* Deep elegant purple */
+  --color-purple-light: #B266D0;
+  
+  --success: #2ECC71;
+  --danger: #E74C3C;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-jakarta), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-syne), sans-serif;
+  font-weight: 700;
+}
+
+.app-container {
+  min-height: 100vh;
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--bg-main);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(21, 17, 32, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.text-gradient-saffron {
+  background: linear-gradient(135deg, var(--color-saffron), var(--color-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
